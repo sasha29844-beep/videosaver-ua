@@ -261,7 +261,7 @@ def download(url, folder, mode):
         return sorted(p for p in Path(folder).rglob("*")
                       if p.is_file() and p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"})
     options = {
-        "format": "bestaudio/best" if mode == "audio" else "best[ext=mp4][filesize<=48000000]/best[ext=mp4][filesize<=200000000]/best[ext=mp4]",",
+                "format": "bestaudio/best" if mode == "audio" else "best[ext=mp4][filesize<=48000000]/best[ext=mp4][filesize<=200000000]/best[ext=mp4]",
         "outtmpl": folder + "/media.%(ext)s",
         "noplaylist": True,
         "max_filesize": MAX_VIDEO_INPUT if mode == "video" else MAX_SIZE,
