@@ -183,9 +183,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "🎬 Вітаю у VideoSaver UA!\n\n"
         "📱 TikTok\n"
-        "📸 Instagram та Reels\n"
-        "▶️ YouTube та Shorts\n"
-        "📘 Facebook\n🧵 Threads\n\n"
+        "📸 Instagram та Reels\n\n"
         "⚡ Надішли посилання та обери відео, MP3 або фото.\n"
         "💸 Безкоштовно\n"
         "🇺🇦 Українською мовою\n\n"
